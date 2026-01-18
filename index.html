@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Living Alphabet Board</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+  <h1>🔤 Living Alphabet Board</h1>
+  <p>An interactive alphabet exploring motion, meaning, and accessibility.</p>
+</header>
+
+<main>
+  <section 
+    class="alphabet-board"
+    role="grid"
+    aria-label="Interactive Alphabet Board"
+  >
+    <!-- Letters injected by JS -->
+  </section>
+
+  <section class="detail-panel" aria-live="polite">
+    <h2 id="detail-letter">Select a letter</h2>
+    <p id="detail-word">Hover or click a letter to explore.</p>
+  </section>
+
+  <div class="mood-toggle" role="group" aria-label="Alphabet mood selector">
+  <button data-mood="calm">Calm</button>
+  <button data-mood="playful">Playful</button>
+  <button data-mood="serious">Serious</button>
+  <button data-mood="chaotic">Chaotic</button>
+</div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
